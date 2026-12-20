@@ -1,13 +1,12 @@
 
 
-
     
   
 schema_version: 1
 
 context:
   name: asio
-  version: "1-39-0"
+  version: "1-40-0"
 
 package:
   name: ${{ name|lower }}
@@ -15,7 +14,7 @@ package:
 
 source:
   url: https://github.com/chriskohlhoff/${{ name }}/archive/${{ name }}-${{ version }}.tar.gz
-  sha256: cc27087fad4b6d85c6b8e4c896c57144b417cfc5a5eab9e204565f51adaec1de
+  sha256: 804a4650416f63be74d429ce1ce72d39df9409ed8af4ab23346193561ff5bb97
 
 build:
   number: 0
